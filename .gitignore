@@ -1,0 +1,6 @@
+node_modules/
+cache.json
+*.mp3
+*.txt
+.env
+.DS_Store

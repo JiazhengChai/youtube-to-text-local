@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube to Text Local",
+  "version": "1.0",
+  "description": "Transcribe YouTube videos using local Whisper resources.",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/watch*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ]
+}

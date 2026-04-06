@@ -1,0 +1,52 @@
+#yt-to-text-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    color: white;
+    padding: 0 16px;
+    height: 36px;
+    font-family: "Roboto", "Arial", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-left: 8px;
+    transition: background-color 0.2s ease;
+}
+
+#yt-to-text-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#yt-to-text-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.yt-to-text-icon {
+    margin-right: 6px;
+    font-size: 16px;
+}
+
+/* For Light Mode */
+body[style*="background-color: #f9f9f9"] #yt-to-text-btn,
+body[style*="background-color: white"] #yt-to-text-btn {
+    background-color: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: #0f0f0f;
+}
+
+body[style*="background-color: #f9f9f9"] #yt-to-text-btn:hover,
+body[style*="background-color: white"] #yt-to-text-btn:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.loading .yt-to-text-icon {
+    animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
